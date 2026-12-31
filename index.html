@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#171a2e">
+  <title>Neon Fist — Pixel Brawler</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell" aria-label="Neon Fist pixel action platformer">
+    <canvas id="game" width="480" height="270" aria-label="Game canvas"></canvas>
+    <div class="vignette"></div>
+    <header class="hud" id="hud" hidden>
+      <div class="hero-panel">
+        <div class="avatar">✦</div>
+        <div class="hero-stats"><div class="hero-name">KAI <span>LV <b id="level">01</b></span></div><div class="health-track"><i id="health-fill"></i></div><div class="special-track"><i id="special-fill"></i></div></div>
+      </div>
+      <div class="stage-panel"><div class="stage-kicker">MISSION <span id="stage-number">01</span></div><div class="stage-name" id="stage-name">SUNSET VILLAGE</div><div class="stage-progress"><i id="progress-fill"></i></div></div>
+      <div class="coin-panel"><span class="coin-icon">●</span><span id="coins">000</span><small>COINS</small></div>
+      <button class="pause-button" id="pause-button" aria-label="Pause">Ⅱ</button>
+    </header>
+    <div class="boss-hud" id="boss-hud" hidden><div class="boss-title"><span>⚠</span> <b id="boss-name">THE ENFORCER</b> <span>⚠</span></div><div class="boss-track"><i id="boss-fill"></i></div></div>
+    <div class="toast" id="toast"></div>
+    <section class="screen title-screen" id="title-screen">
+      <div class="eyebrow"><span></span> A NEON FIST ORIGINAL <span></span></div>
+      <div class="title-mark"><div class="title-kicker">THE STREETS HAVE A NEW</div><h1>NEON<br><em>FIST</em></h1><div class="title-sub">PIXEL BRAWLER <b>✦</b> 199X</div></div>
+      <p class="title-copy">One hero. One city. A whole lot of trouble.</p>
+      <button class="primary-button" id="start-button">START THE FIGHT <span>→</span></button>
+      <div class="controls-hint"><span>← →</span> MOVE <span>SPACE</span> JUMP <span>Z</span> PUNCH <span>X</span> KICK <span>C</span> SPECIAL</div>
+      <div class="title-foot"><span>★</span> BUILT FOR THE BRAVE <span>★</span></div>
+    </section>
+    <section class="screen pause-screen" id="pause-screen" hidden>
+      <div class="eyebrow">TAKE A BREATHER</div><h2>PAUSED<span>.</span></h2><p>The streets can wait.</p>
+      <button class="primary-button" id="resume-button">BACK TO IT <span>→</span></button>
+      <button class="text-button" id="restart-button">RESTART MISSION</button>
+    </section>
+    <section class="screen result-screen" id="result-screen" hidden>
+      <div class="eyebrow" id="result-eyebrow">MISSION COMPLETE</div><h2 id="result-title">NICE WORK<span>!</span></h2><p id="result-copy">The neighborhood owes you one.</p>
+      <div class="result-score"><span>COINS COLLECTED</span><b id="result-coins">000</b></div>
+      <button class="primary-button" id="continue-button">NEXT MISSION <span>→</span></button>
+    </section>
+    <div class="touch-controls" id="touch-controls" aria-label="Touch controls">
+      <div class="move-pad"><button data-action="left" aria-label="Move left">◀</button><button data-action="right" aria-label="Move right">▶</button></div>
+      <div class="action-pad"><button data-action="jump" class="jump-button" aria-label="Jump">↑</button><button data-action="punch" aria-label="Punch">P</button><button data-action="kick" aria-label="Kick">K</button><button data-action="special" class="special-button" aria-label="Special attack">✦</button></div>
+    </div>
+    <div class="mobile-tip" id="mobile-tip">MOVE <b>◀ ▶</b> &nbsp; FIGHT <b>P K ✦</b></div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
